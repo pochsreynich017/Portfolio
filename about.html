@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poch Sreynich Portfolio</title>
+    <link rel="icon" type="image/png" href="./assets/image/profile.png">
+    <link rel="stylesheet" href="./assets/bootstrap/css/bootstrap.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Lilita+One&family=Moul&family=Nokora:wght@100;300;400;700;900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Suwannaphum:wght@100;300;400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#home">
+                <span class="brand-icon">
+                    <img src="./assets/image/profile.png" alt="Logo" width="50" height="50"
+                        class="d-inline-block align-text-top rounded-10">
+                </span>
+                <span data-i18n="navbar.brand">Portfolio</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="collapse navbar-collapse mobile-menu-popup" id="navbarNav">
+                <button type="button" class="btn-close mobile-menu-close d-lg-none " data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home" data-i18n="navbar.home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="navbar.about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="navbar.projects">Projects</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="navbar.skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience"
+                            data-i18n="navbar.experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="navbar.contact">Contact</a></li>
+                    <li class="nav-item">
+                        <div class="language-toggle ms-2">
+                            <button class="lang-btn active" id="langEn" data-lang="en">EN</button>
+                            <button class="lang-btn" id="langKh" data-lang="kh">ខ្មែរ</button>
+
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <button class="theme-toggle btn btn-outline-light ms-2 " id="themeToggle">
+                            <i class="theme-icon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="mobileMenuLabel">Menu</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"><i
+                    class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 mobile-offcanvas-nav">
+                <li class="nav-item"><a class="nav-link" href="#home" data-bs-dismiss="offcanvas"
+                        data-i18n="navbar.home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about" data-bs-dismiss="offcanvas"
+                        data-i18n="navbar.about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects" data-bs-dismiss="offcanvas"
+                        data-i18n="navbar.projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills" data-bs-dismiss="offcanvas"
+                        data-i18n="navbar.skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experience" data-bs-dismiss="offcanvas"
+                        data-i18n="navbar.experience">Experience</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact" data-bs-dismiss="offcanvas"
+                        data-i18n="navbar.contact">Contact</a></li>
+                <li class="nav-item mt-3">
+                    <div class="language-toggle w-100 justify-content-center">
+                        <button class="lang-btn active" id="langEnMobile" data-lang="en">EN</button>
+                        <button class="lang-btn" id="langKhMobile" data-lang="kh">ខ្មែរ</button>
+                    </div>
+                </li>
+                <li class="nav-item ">
+                    <button class="theme-toggle btn btn-outline-light w-100" id="themeToggleMobile">
+                        <i class="theme-icon"><img src="./assets/image/moon.png" alt=""></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="row mb-5 g-4">
+                <!-- Brand Section -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-section">
+                        <h5 class="footer-title mb-3" data-i18n="footer.brand">Poch Sreynich</h5>
+                        <p class="small text-muted" data-i18n="footer.about">Full Stack Developer crafting modern,
+                            scalable web solutions. Passionate about clean code and innovative technology.</p>
+                        <div class="mt-3">
+                            <span class="badge bg-primary me-2">Web Development</span>
+                            <span class="badge bg-info">Full Stack</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-section">
+                        <h5 class="footer-title mb-3" data-i18n="footer.navigation">Navigation</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><a href="index.html#home"
+                                    class="text-decoration-none text-muted small footer-link"
+                                    data-i18n="footer.home">Home</a></li>
+                            <li class="mb-2"><a href="index.html#about"
+                                    class="text-decoration-none text-muted small footer-link"
+                                    data-i18n="footer.about_link">About Me</a></li>
+                            <li class="mb-2"><a href="index.html#projects"
+                                    class="text-decoration-none text-muted small footer-link"
+                                    data-i18n="footer.projects_link">Projects</a></li>
+                            <li class="mb-2"><a href="index.html#skills"
+                                    class="text-decoration-none text-muted small footer-link"
+                                    data-i18n="footer.skills_link">Skills</a></li>
+                            <li class="mb-2"><a href="index.html#contact"
+                                    class="text-decoration-none text-muted small footer-link"
+                                    data-i18n="footer.contact_link">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-section">
+                        <h5 class="footer-title mb-3" data-i18n="footer.services">Services</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><span class="text-muted small"><i class="fas fa-code me-2"></i><span
+                                        data-i18n="footer.web_dev">Web Development</span></span></li>
+                            <li class="mb-2"><span class="text-muted small"><i class="fas fa-database me-2"></i><span
+                                        data-i18n="footer.backend">Backend Solutions</span></span></li>
+                            <li class="mb-2"><span class="text-muted small"><i class="fas fa-paint-brush me-2"></i><span
+                                        data-i18n="footer.frontend">Frontend Design</span></span></li>
+                            <li class="mb-2"><span class="text-muted small"><i class="fas fa-sync me-2"></i><span
+                                        data-i18n="footer.optimization">Performance Tuning</span></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Connect -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-section">
+                        <h5 class="footer-title mb-3" data-i18n="footer.connect">Connect With Me</h5>
+                        <p class="small text-muted mb-3" data-i18n="footer.social_desc">Let's collaborate and build
+                            something amazing together!</p>
+                        <div class="social-links">
+                            <a href="https://github.com" class="social-icon me-2" title="GitHub"
+                                data-i18n-title="footer.github">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com" class="social-icon me-2" title="LinkedIn"
+                                data-i18n-title="footer.linkedin">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://twitter.com" class="social-icon me-2" title="Twitter"
+                                data-i18n-title="footer.twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="mailto:your.email@example.com" class="social-icon" title="Email"
+                                data-i18n-title="footer.email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <hr class="bg-secondary">
+
+            <!-- Footer Bottom -->
+            <div class="row align-items-center pt-4">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <p class="small text-muted mb-0" data-i18n="footer.copyright">&copy; 2024 Poch Sreynich. All rights
+                        reserved. | <a href="#" class="text-muted text-decoration-none footer-link"
+                            data-i18n="footer.privacy">Privacy Policy</a></p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="small text-muted mb-0" data-i18n="footer.made">Made with <i
+                            class="fas fa-heart text-danger"></i> using React & Node.js</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/translations.js"></script>
+    <script src="js/theme.js"></script>
+
+</body>
+
+</html>
