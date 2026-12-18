@@ -39,25 +39,35 @@
                     data-bs-target="#navbarNav" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="#home" data-i18n="navbar.home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="navbar.about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="navbar.projects">Projects</a>
+                    <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="navbar.about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html"
+                            data-i18n="navbar.projects">Projects</a>
                     </li>
-                    <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="navbar.skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience"
+                    <li class="nav-item"><a class="nav-link" href="skills.html" data-i18n="navbar.skills">Skills</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="experience.html"
                             data-i18n="navbar.experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="navbar.contact">Contact</a></li>
-                    <li class="nav-item">
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="navbar.contact">Contact</a>
+                    </li>
+                    <li class="nav-item w-28 d-flex align-items-center">
                         <div class="language-toggle ms-2">
                             <button class="lang-btn active" id="langEn" data-lang="en">EN</button>
                             <button class="lang-btn" id="langKh" data-lang="kh">ខ្មែរ</button>
+                        </div>
 
+                        <div class="nav-item d-flex">
+                            <button class="theme-toggle btn btn-outline-light ms-2 " id="themeToggle">
+                                <i class="theme-icon"></i>
+                            </button>
+                            <a href="/assets/image/documents/Sreynich_Poch_Resume_modern.pdf"
+                                class="text-decoration-none" download title="Download CV">
+                                <button class="btn-download btn btn-outline-light ms-2 ">
+                                    <i class="fa-solid fa-circle-arrow-down"></i>
+                                </button>
+                            </a>
                         </div>
                     </li>
-                    <li class="nav-item">
-                        <button class="theme-toggle btn btn-outline-light ms-2 " id="themeToggle">
-                            <i class="theme-icon"></i>
-                        </button>
-                    </li>
+
                 </ul>
             </div>
         </div>
@@ -71,17 +81,17 @@
         </div>
         <div class="offcanvas-body">
             <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 mobile-offcanvas-nav">
-                <li class="nav-item"><a class="nav-link" href="#home" data-bs-dismiss="offcanvas"
+                <li class="nav-item"><a class="nav-link" href="index.html" data-bs-dismiss="offcanvas"
                         data-i18n="navbar.home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#about" data-bs-dismiss="offcanvas"
+                <li class="nav-item"><a class="nav-link" href="about.html" data-bs-dismiss="offcanvas"
                         data-i18n="navbar.about">About</a></li>
-                <li class="nav-item"><a class="nav-link" href="#projects" data-bs-dismiss="offcanvas"
+                <li class="nav-item"><a class="nav-link" href="projects.html" data-bs-dismiss="offcanvas"
                         data-i18n="navbar.projects">Projects</a></li>
-                <li class="nav-item"><a class="nav-link" href="#skills" data-bs-dismiss="offcanvas"
+                <li class="nav-item"><a class="nav-link" href="skills.html" data-bs-dismiss="offcanvas"
                         data-i18n="navbar.skills">Skills</a></li>
-                <li class="nav-item"><a class="nav-link" href="#experience" data-bs-dismiss="offcanvas"
+                <li class="nav-item"><a class="nav-link" href="experience.html" data-bs-dismiss="offcanvas"
                         data-i18n="navbar.experience">Experience</a></li>
-                <li class="nav-item"><a class="nav-link" href="#contact" data-bs-dismiss="offcanvas"
+                <li class="nav-item"><a class="nav-link" href="contact.html" data-bs-dismiss="offcanvas"
                         data-i18n="navbar.contact">Contact</a></li>
                 <li class="nav-item mt-3">
                     <div class="language-toggle w-100 justify-content-center">
@@ -155,6 +165,55 @@
         </div>
     </section>
 
+    <!-- education -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5" data-i18n="education.title">Education</h2>
+            <div class="row justify-content-center bg-light-alt timeline-content">
+                <div class="education-image col-lg-5 text-center mb-4 mb-lg-0  ">
+                    <i class="fa-solid fa-graduation-cap "></i>
+                </div>
+                <div class="col-lg-7">
+                    <div class="education-card p-4 mb-4">
+
+                        <h3 class="education-degree" data-i18n="education.degree">Bachelor of Science in Computer
+                            Science</h3>
+                        <p class="education-institution" data-i18n="education.institution">Royal University of Phnom
+                            Penh</p>
+                        <p class="education-description" data-i18n="education.description">Focused on software
+                            development, algorithms, and web technologies. Graduated with honors and actively
+                            participated in coding competitions and tech clubs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container mt-5">
+            <div class="row justify-content-center timeline-content ">
+                <div class="col-lg-5 text-center mb-4 mb-lg-0 order-lg-2 order-md-1">
+                    <img src="./assets/image/Big-data.jpg" alt="Education Image"
+                        class="img-fluid rounded-2 education-pic">
+                </div>
+
+                <div class="col-lg-7 order-1">
+                    <div class="education-card p-4 mb-4">
+                        <h3 class="education-degree" data-i18n="education.degree"> Coding & Programming by Python and
+                            Big Data.
+                        </h3>
+                        <p class="education-institution" data-i18n="education.institution">Inovation Techonolgy Center
+                            in RUPP sponser by Sumsung Inovation Campus.
+                        </p>
+                        <p class="education-description" data-i18n="education.description">Actively learning Python and
+                            Big
+                            Data to build skills in data processing, analytics, scalability, and efficient software
+                            solutions.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
     <!-- Projects Section -->
     <section id="projects" class="section-padding bg-light-alt">
         <div class="container">
@@ -223,249 +282,6 @@
                     </div>
                 </div>
 
-                <!-- Project 4 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="project-card">
-                        <div class="project-image"
-                            style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
-                            🎬
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title" data-i18n="project4.title">Movie Streaming App</h3>
-                            <p class="project-description" data-i18n="project4.desc">A movie streaming platform with
-                                user recommendations,
-                                watchlist, and advanced search filters powered by machine learning.</p>
-                            <div class="project-tags">
-                                <span class="badge bg-primary">React Native</span>
-                                <span class="badge bg-info">Python</span>
-                                <span class="badge bg-success">TensorFlow</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="project-card">
-                        <div class="project-image"
-                            style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
-                            ✅
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title" data-i18n="project5.title">Task Management Tool</h3>
-                            <p class="project-description" data-i18n="project5.desc">Collaborative task management
-                                system with real-time updates,
-                                team collaboration, and project tracking features.</p>
-                            <div class="project-tags">
-                                <span class="badge bg-primary">Vue.js</span>
-                                <span class="badge bg-secondary">Express</span>
-                                <span class="badge bg-danger">Redis</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 6 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="project-card">
-                        <div class="project-image"
-                            style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
-                            📸
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title" data-i18n="project6.title">Photo Gallery App</h3>
-                            <p class="project-description" data-i18n="project6.desc">Feature-rich photo gallery with
-                                cloud storage, image editing,
-                                and social sharing capabilities with album management.</p>
-                            <div class="project-tags">
-                                <span class="badge bg-primary">React</span>
-                                <span class="badge bg-info">AWS S3</span>
-                                <span class="badge bg-success">GraphQL</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section-padding">
-        <div class="container">
-            <h2 class="section-title text-center mb-5" data-i18n="skills.title">Technical Skills</h2>
-            <div class="row g-4">
-                <!-- Frontend -->
-                <div class="col-md-6">
-                    <div class="skill-category">
-                        <h3 class="skill-category-title" data-i18n="skills.frontend">Frontend Development</h3>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>React.js</span>
-                                <span class="text-muted">90%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>Vue.js</span>
-                                <span class="text-muted">85%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>JavaScript/ES6+</span>
-                                <span class="text-muted">95%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 95%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>HTML5 & CSS3</span>
-                                <span class="text-muted">95%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 95%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>Tailwind CSS</span>
-                                <span class="text-muted">88%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 88%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Backend -->
-                <div class="col-md-6">
-                    <div class="skill-category">
-                        <h3 class="skill-category-title" data-i18n="skills.backend">Backend Development</h3>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>Node.js</span>
-                                <span class="text-muted">92%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 92%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>Express.js</span>
-                                <span class="text-muted">90%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>Python</span>
-                                <span class="text-muted">80%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>MongoDB</span>
-                                <span class="text-muted">88%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 88%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>PostgreSQL</span>
-                                <span class="text-muted">85%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 85%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Other Tools -->
-                <div class="col-md-6">
-                    <div class="skill-category">
-                        <h3 class="skill-category-title" data-i18n="skills.tools">Tools & Platforms</h3>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>Git & GitHub</span>
-                                <span class="text-muted">93%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 93%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>Docker</span>
-                                <span class="text-muted">82%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 82%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>AWS</span>
-                                <span class="text-muted">80%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>REST API Design</span>
-                                <span class="text-muted">91%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 91%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="d-flex justify-content-between mb-2">
-                                <span>GraphQL</span>
-                                <span class="text-muted">85%</span>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 85%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Core Competencies -->
-                <div class="col-md-6">
-                    <div class="skill-category">
-                        <h3 class="skill-category-title" data-i18n="skills.core">Core Competencies</h3>
-                        <div class="competencies">
-                            <span class="competency-badge">Responsive Design</span>
-                            <span class="competency-badge">Performance Optimization</span>
-                            <span class="competency-badge">UI/UX Implementation</span>
-                            <span class="competency-badge">Database Design</span>
-                            <span class="competency-badge">API Development</span>
-                            <span class="competency-badge">Problem Solving</span>
-                            <span class="competency-badge">Code Review</span>
-                            <span class="competency-badge">Agile Methodology</span>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
@@ -532,185 +348,9 @@
         </div>
     </section>
 
-    <!-- Certificates Section -->
-    <section id="certificates" class="section-padding bg-light-alt">
-        <div class="container">
-            <h2 class="section-title text-center mb-5" data-i18n="certificates.title">Certificates & Achievements</h2>
-            <div class="row g-4">
-                <!-- Certificate 1 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="certificate-card">
-                        <div class="certificate-header">
-                            <div class="certificate-icon">🏆</div>
-                            <span class="certificate-badge">Verified</span>
-                        </div>
-                        <div class="certificate-body">
-                            <h3 class="certificate-title" data-i18n="cert1.title">React Advanced Patterns</h3>
-                            <p class="certificate-issuer" data-i18n="cert1.issuer">Udemy</p>
-                            <p class="certificate-date" data-i18n="cert1.date">Completed: March 2024</p>
-                            <p class="certificate-description" data-i18n="cert1.desc">Advanced React patterns including
-                                hooks, context API, and
-                                performance optimization techniques.</p>
-                            <a href="#" class="certificate-link">View Certificate →</a>
-                        </div>
-                    </div>
-                </div>
 
-                <!-- Certificate 2 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="certificate-card">
-                        <div class="certificate-header">
-                            <div class="certificate-icon">🎓</div>
-                            <span class="certificate-badge">Verified</span>
-                        </div>
-                        <div class="certificate-body">
-                            <h3 class="certificate-title" data-i18n="cert2.title">Full Stack Web Development</h3>
-                            <p class="certificate-issuer" data-i18n="cert2.issuer">Codecademy</p>
-                            <p class="certificate-date" data-i18n="cert2.date">Completed: January 2024</p>
-                            <p class="certificate-description" data-i18n="cert2.desc">Comprehensive course covering
-                                frontend, backend, database
-                                design, and deployment strategies.</p>
-                            <a href="#" class="certificate-link">View Certificate →</a>
-                        </div>
-                    </div>
-                </div>
 
-                <!-- Certificate 3 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="certificate-card">
-                        <div class="certificate-header">
-                            <div class="certificate-icon">☁️</div>
-                            <span class="certificate-badge">Verified</span>
-                        </div>
-                        <div class="certificate-body">
-                            <h3 class="certificate-title" data-i18n="cert3.title">AWS Solutions Architect</h3>
-                            <p class="certificate-issuer" data-i18n="cert3.issuer">Amazon Web Services</p>
-                            <p class="certificate-date" data-i18n="cert3.date">Completed: November 2023</p>
-                            <p class="certificate-description" data-i18n="cert3.desc">Professional certification in AWS
-                                cloud architecture,
-                                EC2, S3, Lambda, and RDS services.</p>
-                            <a href="#" class="certificate-link">View Certificate →</a>
-                        </div>
-                    </div>
-                </div>
 
-                <!-- Certificate 4 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="certificate-card">
-                        <div class="certificate-header">
-                            <div class="certificate-icon">🐍</div>
-                            <span class="certificate-badge">Verified</span>
-                        </div>
-                        <div class="certificate-body">
-                            <h3 class="certificate-title" data-i18n="cert4.title">Python for Data Science</h3>
-                            <p class="certificate-issuer" data-i18n="cert4.issuer">DataCamp</p>
-                            <p class="certificate-date" data-i18n="cert4.date">Completed: September 2023</p>
-                            <p class="certificate-description" data-i18n="cert4.desc">Data analysis, visualization, and
-                                machine learning with
-                                Python, NumPy, Pandas, and Scikit-learn.</p>
-                            <a href="#" class="certificate-link">View Certificate →</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Certificate 5 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="certificate-card">
-                        <div class="certificate-header">
-                            <div class="certificate-icon">🔒</div>
-                            <span class="certificate-badge">Verified</span>
-                        </div>
-                        <div class="certificate-body">
-                            <h3 class="certificate-title" data-i18n="cert5.title">Web Security Essentials</h3>
-                            <p class="certificate-issuer" data-i18n="cert5.issuer">Cybrary</p>
-                            <p class="certificate-date" data-i18n="cert5.date">Completed: July 2023</p>
-                            <p class="certificate-description" data-i18n="cert5.desc">OWASP top 10, secure coding
-                                practices, authentication,
-                                encryption, and vulnerability management.</p>
-                            <a href="#" class="certificate-link">View Certificate →</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Certificate 6 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="certificate-card">
-                        <div class="certificate-header">
-                            <div class="certificate-icon">🚀</div>
-                            <span class="certificate-badge">Verified</span>
-                        </div>
-                        <div class="certificate-body">
-                            <h3 class="certificate-title" data-i18n="cert6.title">Docker & Kubernetes</h3>
-                            <p class="certificate-issuer" data-i18n="cert6.issuer">Linux Academy</p>
-                            <p class="certificate-date" data-i18n="cert6.date">Completed: May 2023</p>
-                            <p class="certificate-description" data-i18n="cert6.desc">Containerization with Docker,
-                                orchestration with
-                                Kubernetes, and deployment automation.</p>
-                            <a href="#" class="certificate-link">View Certificate →</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section-padding">
-        <div class="container">
-            <h2 class="section-title text-center mb-5" data-i18n="contact.title">Get In Touch</h2>
-            <div class="row">
-                <div class="col-lg-8 mx-auto">
-                    <p class="text-center text-muted mb-5" data-i18n="contact.text">I'm always interested in hearing
-                        about new projects and
-                        opportunities. Feel free to reach out!</p>
-                    <div class="row g-4 text-center mb-5">
-                        <div class="col-md-4">
-                            <div class="contact-card">
-                                <div class="contact-icon"><img src="./assets/image/email.png" alt="Email" width="50"
-                                        height="50"></div>
-                                <h4 data-i18n="contact.email">Email</h4>
-                                <p><a href="mailto:sreynitpoch@gmail.com"
-                                        class="text-decoration-none">sreynitpoch@gmail.com</a></p>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="contact-card">
-                                <div class="contact-icon"><img src="./assets/image/telephone.png" alt="Phone" width="50"
-                                        height="50"></div>
-                                <h4 data-i18n="contact.phone">Phone</h4>
-                                <p><a href="tel:+855978542397" class="text-decoration-none"
-                                        data-i18n="contact.phone.number">+855 97 85 42 397</a></p>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="contact-card">
-                                <div class="contact-icon"><img src="./assets/image/google-maps.png" alt="Location"
-                                        width="50" height="50"></div>
-                                <h4 data-i18n="contact.location">Location</h4>
-                                <p data-i18n="contact.location.text">Phnom Penh, Cambodia</p>
-                            </div>
-                        </div>
-                    </div>
-                    <form class="contact-form">
-                        <div class="mb-3">
-                            <input type="text" class="form-control form-control-lg" data-i18n-placeholder="contact.name"
-                                placeholder="Your Name" required>
-                        </div>
-                        <div class="mb-3">
-                            <input type="email" class="form-control form-control-lg"
-                                data-i18n-placeholder="contact.emailInput" placeholder="Your Email" required>
-                        </div>
-                        <div class="mb-3">
-                            <textarea class="form-control form-control-lg" rows="5"
-                                data-i18n-placeholder="contact.message" placeholder="Your Message" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-lg w-100" data-i18n="contact.send">Send
-                            Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- Footer -->
     <footer class="footer bg-dark text-light pt-5 pb-3">

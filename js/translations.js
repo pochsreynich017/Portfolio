@@ -293,7 +293,7 @@ const translations = {
     "footer.linkedin": "LinkedIn",
     "footer.telegram": "Telegram",
     "footer.email": "អ៊ីមែល",
-    "footer.copyright": "© 2024 Poch Sreynich។ រក្សា​សិទិ្ធ​គ្រប់​គ្រាន់។",
+    "footer.copyright": "2026 ប៉ូច ស្រីនិច រក្សាសិទ្ធិគ្រប់យ៉ាង។",
     "footer.privacy": "គោលការណ៍ឯកភាព",
     "footer.made": "ផលិតជាមួយ ♥ ដោយ​ប្រើ React និង Node.js",
 
